@@ -1,3 +1,5 @@
+"use strict";
+
 function task1_1()
 {
     console.log("I'm printing to console!");
@@ -117,6 +119,110 @@ function task1_6() {
 }
 
 
+function task1_7() {
+
+    const rolls = parseInt(prompt("How many times do you want to roll the dice?"));
+
+    let sum = 0;
+    let strRollsNums = "";
+
+    for (let i = 0; i < rolls; i++) {
+
+        const dice = Math.floor(Math.random() * 6) + 1;
+        if(i < rolls -1)
+        {
+            strRollsNums += dice + " + "
+        }
+        else
+        {
+            strRollsNums += dice
+        }
+
+        sum = sum + dice;
+    }
+
+    document.querySelector("#target1_7").innerHTML =
+        "The sum of dice rolls is: " + strRollsNums + " = " + sum;
+}
+
+
+function task1_8() {
+    const startYear = Number(prompt('Enter the start year:'));
+    const endYear = Number(prompt('Enter the end year:'));
+
+    let html = '<ul>\n';
+
+    for (let year = startYear; year <= endYear; year++) {
+    if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+        html += `  <li>${year}</li>\n`;
+    }
+    }
+
+    html += '</ul>';
+
+    document.querySelector("#target1_8").innerHTML = html
+}
+
+
+function task2_1(){
+    const number = Number(prompt('Enter a number to ceck is prime:'));
+
+    if (number <= 1) {
+        document.querySelector("#target2_1").innerHTML =
+            "[!] The number " + number + " is not a prime number.";
+        return;
+    }
+
+    if(number === 2){
+        document.querySelector("#target2_1").innerHTML = "The number " + number + " is prime number.";
+        return
+    }
+
+    if(number % 2 === 0){
+        document.querySelector("#target2_1").innerHTML = "[!] The number " + number + " is not prime number.";
+        return
+    }
+
+    let M = Math.sqrt(number);
+    for(let counter = 3; counter <= M; counter += 2){
+        if (number % counter === 0)
+        {
+            document.querySelector("#target2_1").innerHTML = "[!] The number " + number + " is not prime number.";
+            return
+        }
+    }
+
+    document.querySelector("#target2_1").innerHTML = "The number " + number + " is prime number.";
+    return
+}
+
+
+function task2_2(){
+    const numDice = Number(prompt('Enter the number of dice:'));
+    const targetSum = Number(prompt('Enter the target sum of eye numbers:'));
+
+    const simulations = 10000;
+    let hits = 0;
+
+    for (let i = 0; i < simulations; i++) {
+        let currentSum = 0;
+
+        for (let d = 0; d < numDice; d++) {
+            const dieRoll = Math.floor(Math.random() * 6) + 1;
+            currentSum += dieRoll;
+        }
+
+        if (currentSum === targetSum) {
+            hits++;
+        }
+    }
+
+    const probability = (hits / simulations) * 100;
+
+    document.querySelector('#target2_2').innerText =
+  `Probability to get sum ${targetSum} with ${numDice} dice is ${probability.toFixed(2)}%`;
+}
+
 document.querySelector("#button1").addEventListener("click", task1_1);
 
 document.querySelector("#button2").addEventListener("click", task1_2);
@@ -132,3 +238,7 @@ document.querySelector("#button6").addEventListener("click", task1_6);
 document.querySelector("#button7").addEventListener("click", task1_7);
 
 document.querySelector("#button8").addEventListener("click", task1_8);
+
+document.querySelector("#button2_1").addEventListener("click", task2_1);
+
+document.querySelector("#button2_2").addEventListener("click", task2_2);
