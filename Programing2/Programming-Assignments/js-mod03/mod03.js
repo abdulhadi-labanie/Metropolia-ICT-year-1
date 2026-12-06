@@ -118,9 +118,26 @@ function task3_8() {
     document.querySelector("#target3_8").innerText = concat(band);
 }
 
-function task3_9() {
+function even(arr) {
+    const evens = [];
 
-    //document.querySelector("#target3_9").innerHTML = 
+    for (const num of arr) {
+        if (num % 2 === 0) {
+            evens.push(num);
+        }
+    }
+
+    return evens;
+}
+
+function task3_9() {
+    const original = [2, 7, 4];
+    const result = even(original);
+
+    console.log('Original:', original);
+    document.querySelector("#target3_9_original").innerHTML = 'Original: ' + original
+    console.log('Even:', result);
+    document.querySelector("#target3_9_even").innerHTML = 'Even: ' + result
 }
 
 function task3_10() {
