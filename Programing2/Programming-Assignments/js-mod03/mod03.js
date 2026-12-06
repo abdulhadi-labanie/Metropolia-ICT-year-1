@@ -21,8 +21,27 @@ function task3_1() {
 }
 
 function task3_2() {
+    const count = Number(prompt('Number of participants:'));
+    const names = [];
 
-    //document.querySelector("#target3_2").innerHTML = 
+    for (let i = 0; i < count; i++) 
+    {
+    names.push(prompt(`Name of participant ${i + 1}:`));
+    }
+
+    names.sort();
+
+    const target = document.querySelector("#target3_2");
+    target.innerHTML = "";
+
+    const ol = document.createElement('ol');
+    for (const name of names) {
+        const li = document.createElement('li');
+        li.innerText = name;
+        ol.appendChild(li);
+    }
+
+    target.appendChild(ol);
 }
 
 function task3_3() {
