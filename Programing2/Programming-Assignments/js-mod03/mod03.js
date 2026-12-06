@@ -45,8 +45,28 @@ function task3_2() {
 }
 
 function task3_3() {
+    const dogs = [];
 
-    //document.querySelector("#target3_3").innerHTML = 
+    for (let i = 0; i < 6; i++) 
+    {
+        dogs.push(prompt(`Enter dog name ${i + 1}:`));
+    }
+
+    dogs.sort().reverse();
+
+    const target = document.querySelector("#target3_3");
+    target.innerHTML = "";
+
+    const ul = document.createElement('ul');
+    for (const dog of dogs) 
+    {
+        const li = document.createElement('li');
+
+        li.innerText = dog;
+        ul.appendChild(li);
+    }
+
+    target.appendChild(ul);
 }
 
 function task3_4() {
