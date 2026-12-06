@@ -1,8 +1,23 @@
 "use strict";
 
 function task3_1() {
+    let numsArray = []
 
-    //document.querySelector("#target3_1").innerHTML = 
+    for(let i= 1; i<=5; i++)
+    {
+        let num = prompt("Enter a number " + i + ":");
+
+        numsArray.push(num);
+    }
+
+    let nums_str = "";
+    for(let i= 5; i>=1; i--)
+    {
+        console.log(i+". Number = " + numsArray[i-1]);
+        nums_str += (i+". Number = " + numsArray[i-1] + "<br>");
+    }
+    
+    document.querySelector("#target3_1").innerHTML = nums_str
 }
 
 function task3_2() {
@@ -51,13 +66,13 @@ function task3_10() {
 }
 
 
-document.querySelector("#target3_1").addEventListener("click", task3_1);
-document.querySelector("#target3_2").addEventListener("click", task3_2);
-document.querySelector("#target3_3").addEventListener("click", task3_3);
-document.querySelector("#target3_4").addEventListener("click", task3_4);
-document.querySelector("#target3_5").addEventListener("click", task3_5);
-document.querySelector("#target3_6").addEventListener("click", task3_6);
-document.querySelector("#target3_7").addEventListener("click", task3_7);
-document.querySelector("#target3_8").addEventListener("click", task3_8);
-document.querySelector("#target3_9").addEventListener("click", task3_9);
-document.querySelector("#target3_10").addEventListener("click", task3_10);
+document.querySelector("#button1").addEventListener("click", task3_1);
+document.querySelector("#button2").addEventListener("click", task3_2);
+document.querySelector("#button3").addEventListener("click", task3_3);
+document.querySelector("#button4").addEventListener("click", task3_4);
+document.querySelector("#button5").addEventListener("click", task3_5);
+document.querySelector("#button6").addEventListener("click", task3_6);
+document.querySelector("#button7").addEventListener("click", task3_7);
+document.querySelector("#button8").addEventListener("click", task3_8);
+document.querySelector("#button9").addEventListener("click", task3_9);
+document.querySelector("#button10").addEventListener("click", task3_10);
