@@ -17,7 +17,7 @@ function task3_1() {
         nums_str += (i+". Number = " + numsArray[i-1] + "<br>");
     }
     
-    document.querySelector("#target3_1").innerHTML = nums_str
+    document.querySelector("#target3_1").innerHTML = nums_str;
 }
 
 function task3_2() {
@@ -70,8 +70,23 @@ function task3_3() {
 }
 
 function task3_4() {
+    const nums = [];
+    while (true) 
+    {
+        const n = Number(prompt('Enter a number (0 to stop):'));
+        if (n === 0) break;
+        nums.push(n);
+    }
 
-    //document.querySelector("#target3_4").innerHTML = 
+    nums.sort((a, b) => b - a);
+
+    let nums_str = "";
+    for (const n of nums) 
+    {
+        console.log(n);
+        nums_str += (n + "<br>");
+    }
+    document.querySelector("#target3_4").innerHTML = nums_str;
 }
 
 function task3_5() {
