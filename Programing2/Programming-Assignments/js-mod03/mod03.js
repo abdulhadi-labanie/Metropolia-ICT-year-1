@@ -104,9 +104,18 @@ function task3_7() {
     //document.querySelector("#target3_7").innerHTML = 
 }
 
-function task3_8() {
 
-    //document.querySelector("#target3_8").innerHTML = 
+function concat(arr) {
+  let result = '';
+  for (const item of arr) {
+    result += item;
+  }
+  return result;
+}
+
+function task3_8() {
+    const band = ['Johnny', 'DeeDee', 'Joey', 'Marky'];
+    document.querySelector("#target3_8").innerText = concat(band);
 }
 
 function task3_9() {
