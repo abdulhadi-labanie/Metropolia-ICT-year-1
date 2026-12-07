@@ -1,63 +1,47 @@
-"use strict";
+'use strict';
 
-function task3_1() {
+const folder = 'module3-starter';
 
-    //document.querySelector("#target3_1").innerHTML = 
-}
+document.querySelector('#button1').addEventListener('click', function () {
+  window.open(`${folder}/t1/1.html`, '_blank');
+});
 
-function task3_2() {
+document.querySelector('#button2').addEventListener('click', function () {
+  window.open(`${folder}/t2/2.html`, '_blank');
+});
 
-    //document.querySelector("#target3_2").innerHTML = 
-}
+document.querySelector('#button3').addEventListener('click', function () {
+  window.open(`${folder}/t3/3.html`, '_blank');
+});
 
-function task3_3() {
+document.querySelector('#button4').addEventListener('click', function () {
+  window.open(`${folder}/t4/4.html`, '_blank');
+});
 
-    //document.querySelector("#target3_3").innerHTML = 
-}
+document.querySelector('#button5').addEventListener('click', function () {
+  window.open(`${folder}/t5/5.html`, '_blank');
+});
 
-function task3_4() {
+document.querySelector('#button6').addEventListener('click', function () {
+  window.open(`${folder}/t6/6.html`, '_blank');
+});
 
-    //document.querySelector("#target3_4").innerHTML = 
-}
+document.querySelector('#button7').addEventListener('click', function () {
+  window.open(`${folder}/t7/7.html`, '_blank');
+});
 
-function task3_5() {
+document.querySelector('#button8').addEventListener('click', function () {
+  window.open(`${folder}/t8/8.html`, '_blank');
+});
 
-    //document.querySelector("#target3_5").innerHTML = 
-}
+document.querySelector('#button9').addEventListener('click', function () {
+  window.open(`${folder}/t9/9.html`, '_blank');
+});
 
-function task3_6() {
+document.querySelector('#button10').addEventListener('click', function () {
+  window.open(`${folder}/t10/10.html`, '_blank');
+});
 
-    //document.querySelector("#target3_6").innerHTML = 
-}
-
-function task3_7() {
-
-    //document.querySelector("#target3_7").innerHTML = 
-}
-
-function task3_8() {
-
-    //document.querySelector("#target3_8").innerHTML = 
-}
-
-function task3_9() {
-
-    //document.querySelector("#target3_9").innerHTML = 
-}
-
-function task3_10() {
-
-    //document.querySelector("#target3_10").innerHTML = 
-}
-
-
-document.querySelector("#button1").addEventListener("click", task3_1);
-document.querySelector("#button1").addEventListener("click", task3_2);
-document.querySelector("#button1").addEventListener("click", task3_3);
-document.querySelector("#button1").addEventListener("click", task3_4);
-document.querySelector("#button1").addEventListener("click", task3_5);
-document.querySelector("#button1").addEventListener("click", task3_6);
-document.querySelector("#button1").addEventListener("click", task3_7);
-document.querySelector("#button1").addEventListener("click", task3_8);
-document.querySelector("#button1").addEventListener("click", task3_9);
-document.querySelector("#button1").addEventListener("click", task3_10);
+document.querySelector('#button11').addEventListener('click', function () {
+  window.open(`${folder}/t11/11.html`, '_blank');
+});
