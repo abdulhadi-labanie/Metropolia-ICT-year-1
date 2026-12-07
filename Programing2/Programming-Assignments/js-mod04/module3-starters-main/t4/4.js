@@ -13,3 +13,12 @@ const students = [
     id: '5423679',
   },
 ];
+
+const target = document.querySelector('#target');
+
+for (let i = 0; i < students.length; i++) {
+    const option = document.createElement('option');
+    option.value = students[i].id;
+    option.innerText = students[i].name;
+    target.appendChild(option);
+}
